@@ -1,4 +1,4 @@
-"""main.py — news-image-20261128 v1 entrypoint.
+"""main.py — news-image-20261128 v2 entrypoint ("The Saturday Ledger").
 
 Stdlib only, no network, deterministic: copies the bundled entry.png
 (rendered offline by render.py) to the output directory.
